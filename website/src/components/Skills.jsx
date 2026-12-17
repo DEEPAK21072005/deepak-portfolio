@@ -261,8 +261,8 @@ export default function Skills() {
             </div>
 
             <div className="pt-3 border-t border-slate-800 text-[11px] text-slate-400 flex items-center justify-between">
-              <span>Updated: 2025</span>
-              <span className="text-emerald-400 font-medium">✓ Tested via IBM & Shell Projects</span>
+              <span>Updated: 2026</span>
+              <span className="text-emerald-400 font-medium">✓ Applied at Info Origin, IBM &amp; Shell</span>
             </div>
           </div>
 

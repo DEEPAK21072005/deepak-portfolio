@@ -1,5 +1,21 @@
 export const experiences = [
   {
+    id: 'info-origin-ai-engineer',
+    company: 'Info Origin Technologies Pvt Ltd',
+    role: 'AI Engineer Intern',
+    period: 'Nov 2026 – Present',
+    location: 'Dehradun, Uttarakhand (On-site)',
+    type: 'On-site Internship',
+    description: 'Engineering prompt-driven LLM workflows, multi-step agent orchestration pipelines, and backend AI integrations on-site in Dehradun. Connecting Retrieval-Augmented Generation (RAG) and external tool ecosystems via FastAPI, LangChain, LangGraph, and Model Context Protocol (MCP).',
+    impact: [
+      'Designing and optimizing prompt-driven workflows for Large Language Models (LLMs) to ensure reliable, structured, and consistent outputs.',
+      'Building multi-step AI workflows and agent orchestration pipelines using Python, LangChain, and LangGraph.',
+      'Integrating LLMs with backend services, REST APIs, and external tools using FastAPI and JSON-based data handling.',
+      'Implementing Retrieval-Augmented Generation (RAG) and exploring Model Context Protocol (MCP) to connect AI applications with remote tools and data sources.'
+    ],
+    technologies: ['Python', 'LangChain', 'LangGraph', 'FastAPI', 'RAG', 'LLMs', 'MCP', 'REST APIs']
+  },
+  {
     id: 'ibm-ai-cloud',
     company: 'IBM',
     role: 'AI & Cloud Intern',

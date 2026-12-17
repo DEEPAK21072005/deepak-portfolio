@@ -30,7 +30,7 @@ export default function About() {
   };
 
   const domainInterests = [
-    { label: 'LLMs & RAG Architectures', icon: Bot, color: 'text-cyan-400 bg-cyan-500/10 border-cyan-500/30' },
+    { label: 'LLMs, LangGraph & RAG Systems', icon: Bot, color: 'text-cyan-400 bg-cyan-500/10 border-cyan-500/30' },
     { label: 'Computer Vision & Spatial AI', icon: Eye, color: 'text-indigo-400 bg-indigo-500/10 border-indigo-500/30' },
     { label: 'Sustainability & Data Analytics', icon: BarChart3, color: 'text-emerald-400 bg-emerald-500/10 border-emerald-500/30' },
     { label: 'Enterprise Cloud AI', icon: Cloud, color: 'text-amber-400 bg-amber-500/10 border-amber-500/30' },
@@ -90,8 +90,14 @@ export default function About() {
               </p>
 
               <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
-                Through industry internships at <strong className="text-cyan-300">IBM</strong> and <strong className="text-emerald-300">Shell</strong>, 
-                I've gained hands-on experience building Retrieval-Augmented Generation (RAG) pipelines with WatsonX Granite models, 
+                Currently working on-site in Dehradun as an <strong className="text-cyan-300">AI Engineer Intern</strong> at <strong className="text-white">Info Origin Technologies Pvt Ltd</strong>, 
+                I design prompt-driven LLM workflows, build multi-step <strong className="text-cyan-300">LangChain &amp; LangGraph</strong> agent pipelines, 
+                integrate LLMs with backend REST APIs via <strong className="text-indigo-300">FastAPI</strong>, and implement RAG architectures while exploring <strong className="text-amber-300">Model Context Protocol (MCP)</strong>.
+              </p>
+
+              <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
+                Previously, through enterprise internships at <strong className="text-cyan-300">IBM</strong> and <strong className="text-emerald-300">Shell</strong>, 
+                I gained hands-on experience building Retrieval-Augmented Generation (RAG) pipelines with WatsonX Granite models, 
                 forecasting industrial greenhouse gas emissions, and architecting real-time computer vision interfaces.
               </p>
 
@@ -268,7 +274,7 @@ export default function About() {
                 Why Interview Deepak?
               </span>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Proven track record in building RAG pipelines, deploying machine learning systems, and contributing to sustainability data initiatives with a strong academic 8.61 CGPA foundation.
+                Proven track record building multi-step LangGraph agent pipelines, FastAPI LLM backends, and enterprise RAG systems across Info Origin Technologies, IBM, and Shell—backed by an 8.61 CGPA foundation.
               </p>
             </div>
 

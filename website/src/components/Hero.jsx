@@ -57,7 +57,7 @@ export default function Hero() {
             <div className="space-y-2 max-w-2xl">
               <span className="text-xs font-mono text-cyan-400 font-semibold tracking-wider uppercase flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5 text-cyan-400 animate-blink-slow" />
-                AI &amp; Data Analytics Professional
+                {personal.title}
               </span>
               
               <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white font-display leading-[1.1] drop-shadow-lg">
@@ -75,7 +75,7 @@ export default function Hero() {
             </p>
 
             <div className="text-xs sm:text-sm text-slate-300 max-w-2xl border-l-2 border-cyan-400 pl-3 sm:pl-4 py-1.5 bg-cyan-950/25 rounded-r-xl backdrop-blur-sm">
-              Enterprise experience at <strong className="text-white font-semibold">IBM</strong> and <strong className="text-white font-semibold">Shell</strong>. Specializing in Machine Learning, NLP, RAG systems, and predictive data analytics.
+              Currently an <strong className="text-cyan-300 font-semibold">AI Engineer Intern</strong> at <strong className="text-white font-semibold">Info Origin Technologies</strong>, with prior enterprise internships at <strong className="text-white font-semibold">IBM</strong> and <strong className="text-white font-semibold">Shell</strong>. Specializing in LLM workflows, LangChain/LangGraph agents, FastAPI integrations, and RAG systems.
             </div>
 
             {/* CTAs */}
@@ -133,8 +133,8 @@ export default function Hero() {
                 <span className="text-[11px] sm:text-xs text-slate-300 font-medium">CGPA (9.04 SGPA)</span>
               </div>
               <div className="p-2.5 sm:p-3.5 rounded-xl bg-[#0C0C1E]/50 border border-white/10 flex flex-col backdrop-blur-md shadow-lg">
-                <span className="text-base sm:text-xl font-bold font-mono text-amber-400 truncate">IBM &amp; Shell</span>
-                <span className="text-[11px] sm:text-xs text-slate-300 font-medium">Intern Alum</span>
+                <span className="text-base sm:text-xl font-bold font-mono text-amber-400 truncate">Info Origin</span>
+                <span className="text-[11px] sm:text-xs text-slate-300 font-medium truncate">AI Intern &bull; IBM &amp; Shell</span>
               </div>
             </div>
 

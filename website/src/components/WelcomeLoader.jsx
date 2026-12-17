@@ -122,7 +122,7 @@ export default function WelcomeLoader({ onComplete }) {
           </div>
 
           <div className="flex items-center justify-between text-[10px] font-mono text-slate-500">
-            <span>AI MODELS &bull; CLOUD RAG</span>
+            <span>AI AGENTS &bull; CLOUD RAG</span>
             <span>{progress === 100 ? 'LAUNCHING' : 'LOADING'}</span>
           </div>
         </div>
@@ -139,7 +139,7 @@ export default function WelcomeLoader({ onComplete }) {
           <Zap className="w-4 h-4 text-cyan-400 animate-pulse" />
         </div>
         <span className="text-[10px] font-mono text-slate-500 tracking-wider uppercase">
-          &copy; 2025 • All Systems Nominal
+          &copy; {new Date().getFullYear()} • All Systems Nominal
         </span>
       </div>
 

@@ -7,7 +7,7 @@ export const skillCategories = [
   {
     id: 'ai-ml',
     label: 'AI & Machine Learning',
-    skills: ['Machine Learning', 'Deep Learning', 'NLP', 'Prompt Engineering', 'LangChain', 'RAG', 'LLMs']
+    skills: ['Machine Learning', 'Deep Learning', 'NLP', 'Prompt Engineering', 'LangChain', 'LangGraph', 'Multi-Agent Pipelines', 'RAG', 'LLMs']
   },
   {
     id: 'analytics',
@@ -16,12 +16,12 @@ export const skillCategories = [
   },
   {
     id: 'cloud-tools',
-    label: 'Cloud & Tools',
-    skills: ['IBM Cloud', 'WatsonX', 'Git', 'GitHub', 'VS Code', 'REST APIs']
+    label: 'Backend, Cloud & Tools',
+    skills: ['FastAPI', 'REST APIs', 'IBM Cloud', 'WatsonX', 'Git', 'GitHub', 'VS Code']
   },
   {
     id: 'learning',
     label: 'Currently Learning',
-    skills: ['Docker', 'FastAPI', 'Streamlit', 'LangGraph', 'Multi-Agent Systems']
+    skills: ['Model Context Protocol (MCP)', 'Docker', 'Streamlit', 'LLM Evaluation & Safety']
   }
 ];

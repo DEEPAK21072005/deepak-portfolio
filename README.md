@@ -72,7 +72,7 @@ graph TD
 
 ### 3.2. Section Modules & Features
 - **Project Matrix**: Interactive taxonomy allowing recruiters and engineers to filter projects across AI/ML, Data Analytics, Full-Stack, and Computer Vision categories.
-- **Research & Experience Timeline**: Structured chronological view documenting engineering internships at IBM (Edunet) and Shell India, plus academic research publications.
+- **Research & Experience Timeline**: Structured chronological view documenting the current AI Engineer Intern role at Info Origin Technologies Pvt Ltd alongside prior engineering internships at IBM (Edunet) and Shell India, plus academic research publications.
 - **Contact Dispatcher**: Client-side sanitized form submission backed by an Express fallback service ensuring zero drop-off on inquiries.
 
 ---

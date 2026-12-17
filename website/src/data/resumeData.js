@@ -3,15 +3,15 @@ export const ResumeData = {
     name: 'Deepak Polisetti',
     fullName: 'Polisetti M N Venkata Sai Deepak',
     role: 'B.Tech in CSE (AI & ML)',
-    title: 'AI & Data Analytics Professional',
+    title: 'AI Engineer & Data Analytics Professional',
     tagline: 'Transforming complex data and machine learning research into high-impact, real-world intelligent systems.',
     objective: 'Driven AI & Data Analytics engineer focused on developing scalable machine learning models, NLP pipelines, and interactive analytics dashboards that solve tangible business and environmental problems.',
-    bio: 'Computer Science student specializing in AI and Machine Learning at Uttaranchal University. Experienced through enterprise internships at IBM and Shell, building production-grade RAG systems, time-series emissions forecasting pipelines, and intelligent computer vision applications. Driven by curiosity and a bias towards building real-world solutions.',
+    bio: 'Computer Science student specializing in AI and Machine Learning at Uttaranchal University and currently working on-site as an AI Engineer Intern at Info Origin Technologies Pvt Ltd. Previously interned at IBM and Shell, building multi-step LLM agent pipelines (LangChain, LangGraph), FastAPI AI integrations, production-grade RAG systems, and emissions forecasting models.',
     email: 'polisettideepak14348@gmail.com',
     phone: '+91 79815 85468',
     location: 'Dehradun, Uttarakhand, India',
-    status: 'Open to Opportunities',
-    availability: 'Full-time / Internships',
+    status: 'AI Engineer Intern @ Info Origin',
+    availability: 'Open to Full-Time (2027)',
     cgpa: '8.61 / 10.0',
     sgpa: '9.04 / 10.0',
     graduationYear: '2027',
@@ -44,6 +44,25 @@ export const ResumeData = {
   ],
 
   internships: [
+    {
+      id: 'info-origin-ai-engineer',
+      company: 'Info Origin Technologies Pvt Ltd',
+      role: 'AI Engineer Intern',
+      period: 'Nov 2026 – Present',
+      location: 'Dehradun, Uttarakhand (On-site)',
+      current: true,
+      type: 'Agentic AI & LLM Systems',
+      description: 'Engineering prompt-driven LLM workflows, multi-step agent orchestration pipelines, and backend AI integrations on-site in Dehradun. Connecting Retrieval-Augmented Generation (RAG) and external tool ecosystems via FastAPI, LangChain, LangGraph, and Model Context Protocol (MCP).',
+      bullets: [
+        'Designing and optimizing prompt-driven workflows for Large Language Models (LLMs) to ensure reliable, structured, and consistent outputs.',
+        'Building multi-step AI workflows and agent orchestration pipelines using Python, LangChain, and LangGraph.',
+        'Integrating LLMs with backend services, REST APIs, and external tools using FastAPI and JSON-based data handling.',
+        'Implementing Retrieval-Augmented Generation (RAG) and exploring Model Context Protocol (MCP) to connect AI applications with remote tools and data sources.'
+      ],
+      technologies: ['Python', 'LangChain', 'LangGraph', 'FastAPI', 'RAG', 'LLMs', 'MCP', 'REST APIs'],
+      color: '#00F5FF',
+      icon: 'Bot'
+    },
     {
       id: 'ibm-ai-cloud',
       company: 'IBM',
@@ -504,7 +523,7 @@ export const ResumeData = {
       { name: 'Python', score: 92, category: 'Programming', color: '#00F5FF' },
       { name: 'Machine Learning', score: 88, category: 'AI & ML', color: '#10B981' },
       { name: 'NLP & LLMs', score: 89, category: 'AI & ML', color: '#8B5CF6' },
-      { name: 'RAG & LangChain', score: 87, category: 'AI & ML', color: '#00F5FF' },
+      { name: 'RAG & LangGraph', score: 88, category: 'AI & ML', color: '#00F5FF' },
       { name: 'Data Analytics', score: 86, category: 'Analytics', color: '#3B82F6' },
       { name: 'SQL & Databases', score: 85, category: 'Programming', color: '#F59E0B' },
       { name: 'Cloud & WatsonX', score: 84, category: 'Cloud', color: '#3B82F6' },
@@ -524,7 +543,7 @@ export const ResumeData = {
         id: 'ai-ml',
         title: 'AI & Machine Learning',
         color: '#00F5FF',
-        skills: ['Machine Learning', 'Deep Learning', 'NLP', 'Prompt Engineering', 'LangChain', 'RAG', 'LLMs', 'Computer Vision', 'OpenCV', 'MediaPipe', 'scikit-learn', 'PyTorch']
+        skills: ['Machine Learning', 'Deep Learning', 'NLP', 'Prompt Engineering', 'LangChain', 'LangGraph', 'Multi-Agent Pipelines', 'RAG', 'LLMs', 'Computer Vision', 'OpenCV', 'MediaPipe', 'scikit-learn', 'PyTorch']
       },
       {
         id: 'data-analytics',
@@ -534,15 +553,15 @@ export const ResumeData = {
       },
       {
         id: 'cloud-tools',
-        title: 'Cloud & Developer Tools',
+        title: 'Backend, Cloud & Tools',
         color: '#10B981',
-        skills: ['IBM Cloud', 'WatsonX', 'AWS Architecture', 'Git & GitHub', 'VS Code', 'REST APIs', 'Streamlit', 'Jupyter']
+        skills: ['FastAPI', 'REST APIs', 'JSON Data Handling', 'IBM Cloud', 'WatsonX', 'AWS Architecture', 'Git & GitHub', 'VS Code', 'Streamlit', 'Jupyter']
       },
       {
         id: 'currently-learning',
         title: 'Currently Exploring',
         color: '#F59E0B',
-        skills: ['Docker & Containers', 'FastAPI', 'LangGraph', 'Multi-Agent Architectures', 'Quantum Computing Fundamentals']
+        skills: ['Model Context Protocol (MCP)', 'Docker & Containers', 'LLM Evaluation & Safety', 'Quantum Computing Fundamentals']
       }
     ]
   },

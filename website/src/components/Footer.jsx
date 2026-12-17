@@ -43,7 +43,7 @@ export default function Footer({ onOpenAdmin }) {
             </a>
 
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
-              AI &amp; Data Analytics Engineer specializing in Machine Learning, RAG architectures, and predictive analytics. Built with intention and craftsmanship.
+              AI Engineer &amp; Data Analytics professional specializing in LLM agent orchestration, FastAPI AI backends, RAG architectures, and predictive analytics. Built with intention and craftsmanship.
             </p>
 
             <div className="flex items-center gap-2 text-xs text-slate-500 font-mono">
