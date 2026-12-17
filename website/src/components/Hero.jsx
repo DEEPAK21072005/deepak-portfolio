@@ -132,9 +132,9 @@ export default function Hero() {
                 <span className="text-xl sm:text-3xl font-bold font-mono text-emerald-400 drop-shadow-[0_0_10px_rgba(52,211,153,0.4)]">8.61</span>
                 <span className="text-[11px] sm:text-xs text-slate-300 font-medium">CGPA (9.04 SGPA)</span>
               </div>
-              <div className="p-2.5 sm:p-3.5 rounded-xl bg-[#0C0C1E]/50 border border-white/10 flex flex-col backdrop-blur-md shadow-lg">
-                <span className="text-base sm:text-xl font-bold font-mono text-amber-400 truncate">Info Origin</span>
-                <span className="text-[11px] sm:text-xs text-slate-300 font-medium truncate">AI Intern &bull; IBM &amp; Shell</span>
+              <div className="p-2.5 sm:p-3.5 rounded-xl bg-[#0C0C1E]/50 border border-white/10 flex flex-col justify-between backdrop-blur-md shadow-lg">
+                <span className="text-sm sm:text-lg font-bold font-mono text-amber-400 tracking-tight whitespace-nowrap">Info Origin</span>
+                <span className="text-[11px] sm:text-xs text-slate-300 font-medium leading-tight">AI Intern &bull; IBM &amp; Shell</span>
               </div>
             </div>
 
