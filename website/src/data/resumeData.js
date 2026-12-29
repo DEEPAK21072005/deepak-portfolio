@@ -549,7 +549,7 @@ export const ResumeData = {
         id: 'data-analytics',
         title: 'Data & Analytics',
         color: '#3B82F6',
-        skills: ['Power BI', 'Excel & Modeling', 'Tableau', 'Pandas', 'NumPy', 'Data Cleaning', 'Time Series Analysis', 'Exploratory Data Analysis (EDA)']
+        skills: ['Cognite Data Fusion', 'Cognite Flows', 'Power BI', 'Excel & Modeling', 'Tableau', 'Pandas', 'NumPy', 'Data Cleaning', 'Time Series Analysis', 'Exploratory Data Analysis (EDA)']
       },
       {
         id: 'cloud-tools',
@@ -567,6 +567,35 @@ export const ResumeData = {
   },
 
   certifications: [
+    /* Cognite */
+    {
+      id: 'cognite-flows-fundamentals',
+      title: 'Cognite Flows Fundamentals',
+      issuer: 'Cognite',
+      category: 'Automation',
+      date: 'Dec 2026',
+      file: '/assets/certificates/Cognite/Cognite Flows Fundamentals.pdf',
+      badge: 'Cognite Academy'
+    },
+    {
+      id: 'cognite-data-fusion-fundamentals',
+      title: 'Cognite Data Fusion Fundamentals',
+      issuer: 'Cognite',
+      category: 'Data & Analytics',
+      date: 'Dec 2026',
+      file: '/assets/certificates/Cognite/Cognite Data Fusion Fundamentals.pdf',
+      badge: 'Cognite Academy'
+    },
+    {
+      id: 'cognite-isc-fundamentals',
+      title: 'Cognite Integrated Supply Chain (ISC) Fundamentals Training',
+      issuer: 'Cognite',
+      category: 'Data & Analytics',
+      date: '2026',
+      file: '/assets/certificates/Cognite/Cognite Integrated Supply Chain (ISC) Fundamentals Training.pdf',
+      badge: 'Cognite Academy'
+    },
+
     /* IBM */
     {
       id: 'ibm-rag-skillsbuild',

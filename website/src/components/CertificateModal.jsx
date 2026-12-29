@@ -32,7 +32,7 @@ export default function CertificateModal({ isOpen, onClose, cert }) {
           <div className="flex items-center gap-2">
             {cert.file && (
               <a
-                href={cert.file}
+                href={encodeURI(cert.file)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-800 text-slate-200 hover:text-white hover:bg-slate-700 transition-colors"
@@ -56,7 +56,7 @@ export default function CertificateModal({ isOpen, onClose, cert }) {
         <div className="flex-1 bg-[#0A0A0F] relative flex items-center justify-center p-2">
           {cert.file ? (
             <iframe
-              src={cert.file}
+              src={encodeURI(cert.file)}
               title={`Certificate: ${cert.title}`}
               className="w-full h-full rounded-lg border border-slate-800 bg-white"
             />

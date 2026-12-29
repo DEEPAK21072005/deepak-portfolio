@@ -73,6 +73,7 @@ graph TD
 ### 3.2. Section Modules & Features
 - **Project Matrix**: Interactive taxonomy allowing recruiters and engineers to filter projects across AI/ML, Data Analytics, Full-Stack, and Computer Vision categories.
 - **Research & Experience Timeline**: Structured chronological view documenting the current AI Engineer Intern role at Info Origin Technologies Pvt Ltd alongside prior engineering internships at IBM (Edunet) and Shell India, plus academic research publications.
+- **Verified Certifications Vault**: Interactive searchable showcase and PDF modal viewer featuring 38 credentials from Cognite Academy, IBM, Google Cloud, AWS, Infosys, Tata, Deloitte, and JP Morgan.
 - **Contact Dispatcher**: Client-side sanitized form submission backed by an Express fallback service ensuring zero drop-off on inquiries.
 
 ---

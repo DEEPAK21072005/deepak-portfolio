@@ -53,6 +53,7 @@ export default function Certifications({ certifications, onOpenCertModal }) {
 
   const getIssuerBadgeStyle = (issuer) => {
     const styles = {
+      'Cognite': { color: '#60A5FA', bg: 'rgba(37, 99, 235, 0.14)', border: 'rgba(59, 130, 246, 0.35)' },
       'IBM': { color: '#60A5FA', bg: 'rgba(59, 130, 246, 0.12)', border: 'rgba(59, 130, 246, 0.3)' },
       'Google Cloud': { color: '#34D399', bg: 'rgba(16, 185, 129, 0.12)', border: 'rgba(16, 185, 129, 0.3)' },
       'AWS': { color: '#FBBF24', bg: 'rgba(245, 158, 11, 0.12)', border: 'rgba(245, 158, 11, 0.3)' },
@@ -89,7 +90,7 @@ export default function Certifications({ certifications, onOpenCertModal }) {
               {cert.issuer}
             </span>
             <span className="text-[11px] font-mono text-slate-400">
-              {cert.date || '2024–2025'}
+              {cert.date || '2024–2026'}
             </span>
           </div>
 
@@ -132,7 +133,7 @@ export default function Certifications({ certifications, onOpenCertModal }) {
         <div className="flex flex-col items-start mb-8">
           <span className="text-xs font-mono text-amber-400 font-semibold tracking-widest uppercase bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full mb-3 flex items-center gap-1.5">
             <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
-            32+ Verified Accreditations
+            {certifications.length} Verified Accreditations
           </span>
           <div className="flex flex-wrap items-end justify-between gap-4 w-full">
             <div>
@@ -140,7 +141,7 @@ export default function Certifications({ certifications, onOpenCertModal }) {
                 Continuous Learning &amp; Credentials.
               </h2>
               <p className="text-slate-400 text-base max-w-2xl mt-2">
-                Two-tier dynamic motion showcase of professional certifications from IBM, Google Cloud, AWS, Infosys, Tata, and Deloitte.
+                Two-tier dynamic motion showcase of professional certifications from Cognite, IBM, Google Cloud, AWS, Infosys, Tata, and Deloitte.
               </p>
             </div>
 
@@ -156,7 +157,7 @@ export default function Certifications({ certifications, onOpenCertModal }) {
         <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 p-4 rounded-2xl bg-slate-900/60 border border-slate-800/80 backdrop-blur-md">
           {/* Quick Issuer Tabs */}
           <div className="flex flex-wrap items-center gap-1.5 overflow-x-auto pb-1 md:pb-0 scrollbar-none">
-            {issuers.slice(0, 9).map((issuer) => (
+            {issuers.map((issuer) => (
               <button
                 key={issuer}
                 onClick={() => setSelectedIssuer(issuer)}

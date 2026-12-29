@@ -121,7 +121,7 @@ export default function Hero() {
             {/* Stat Row */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3 pt-3 w-full max-w-2xl border-t border-white/10">
               <div className="p-2.5 sm:p-3.5 rounded-xl bg-[#0C0C1E]/50 border border-white/10 flex flex-col backdrop-blur-md shadow-lg">
-                <span className="text-xl sm:text-3xl font-bold font-mono text-cyan-400 drop-shadow-[0_0_10px_rgba(0,245,255,0.4)]">32+</span>
+                <span className="text-xl sm:text-3xl font-bold font-mono text-cyan-400 drop-shadow-[0_0_10px_rgba(0,245,255,0.4)]">{ResumeData.certifications.length}</span>
                 <span className="text-[11px] sm:text-xs text-slate-300 font-medium">Certifications</span>
               </div>
               <div className="p-2.5 sm:p-3.5 rounded-xl bg-[#0C0C1E]/50 border border-white/10 flex flex-col backdrop-blur-md shadow-lg">
@@ -170,8 +170,8 @@ export default function Hero() {
                 <div className="relative aspect-[4/4.5] rounded-xl overflow-hidden bg-slate-900/80">
                   <img
                     src={personal.profileImage}
-                    alt={`${personal.name} — AI and Data Analytics professional`}
-                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                    alt={`${personal.name} — AI Engineer and Data Analytics professional`}
+                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                     loading="eager"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0F]/85 via-transparent to-transparent" />
